@@ -289,6 +289,8 @@ div:has(> blockquote) {
 .bio {
     height: auto;
     width: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
 }
 
 /* Mobile Styles */
