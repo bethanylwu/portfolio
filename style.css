@@ -264,7 +264,7 @@ div:has(> blockquote) {
 
 .end-text {
     font-size: 14px;
-    margin: 10px 10px 60px 10px;
+    margin: 0px 10px 20px 20px;
     text-decoration: none;
     color: rgb(110, 108, 108);
 }
